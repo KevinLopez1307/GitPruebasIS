@@ -1,5 +1,6 @@
 .cuadro{
     width: 100px;
     height: 100 px;
-    background: rebeccapurple;
+    background: blue;
+    border-radius: 40px;
 }
